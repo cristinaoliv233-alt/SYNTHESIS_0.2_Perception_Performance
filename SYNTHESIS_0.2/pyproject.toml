@@ -1,0 +1,10 @@
+[project]
+name = "synthesis-motion-platform"
+version = "0.2.0"
+description = "Local-first multimodal human motion desktop platform"
+requires-python = ">=3.11,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"
